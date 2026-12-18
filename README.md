@@ -1,5 +1,5 @@
-![Logo](http://www.spinmastergames.com/img/games/logo-p21321.png)
-
+![Logo](https://m.media-amazon.com/images/I/61QEuqgg0+L._AC_SX679_.jpg)
+Group: ing-sw-2019-galli-garimoldi-locatelli
 # Santorini Board Game 
 ## Components
 * Galli Paolo
